@@ -1,0 +1,11 @@
+<ul>
+  <li *ngFor="let todo of todos; let i = index">
+    <span
+      (click)="toggle(todo)"
+      [style.textDecoration]="todo.completed ? 'line-through' : 'none'">
+      {{ todo.text }}
+    </span>
+
+    <button (click)="remove(i)">✕</button>
+  </li>
+</ul>
